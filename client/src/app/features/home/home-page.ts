@@ -18,7 +18,7 @@ import { RouterLink } from '@angular/router';
       place-items: center; /* play button sits dead centre */
       background:
         radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.35) 100%),
-        url('/home-bg.svg') center / cover no-repeat;
+        url('/home-bg.webp') center / cover no-repeat;
       overflow: hidden;
       font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
     }
