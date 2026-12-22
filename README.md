@@ -45,16 +45,3 @@ Phase 5+:  Angular -> HTTP /api -> NestJS -> MongoDB
 The engine is kept pure so it can be tested in milliseconds, and so the server can later run
 the same code to verify scores. That is when it moves to `packages/game-engine`.
 
-## Roadmap
-
-- [ ] 1. Scaffold: apps, health check, types and configs
-- [ ] 2. Map and loop: grid, one moving grunt, pause
-- [ ] 3. Basic combat: archer, projectile, gold
-- [ ] 4. Complete match: all towers, enemies and waves, win/lose
-- [ ] 5. Online foundation: MongoDB, register, login
-- [ ] 6. Persistence: save, resume, history
-- [ ] 7. Labyrinth mode: BFS, A*
-- [ ] 8. Ranked: shared engine, replay, leaderboard
-- [ ] 9. Publish
-
-Start with [ticket 1](docs/ticket-01.md).
