@@ -1,0 +1,17 @@
+# Dependencies and build output (recreated by npm)
+node_modules/
+dist/
+coverage/
+.angular/
+*.tsbuildinfo
+
+# Secrets: never commit real ones. Only the template is allowed.
+.env
+.env.*
+!.env.example
+
+# Editor / OS files
+.idea/
+.DS_Store
+Thumbs.db
+*.log
